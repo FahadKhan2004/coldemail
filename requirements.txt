@@ -1,0 +1,13 @@
+ipykernel
+dotenv
+langchain
+langchain-groq
+lanchain_core
+langchain_community
+chromadb
+langchain_community
+bs4
+selenium
+unstructured
+pandas
+streamlit
